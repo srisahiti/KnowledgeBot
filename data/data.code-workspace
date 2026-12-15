@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../eval"
+		},
+		{
+			"path": "../src"
+		},
+		{
+			"path": "../venv"
+		}
+	]
+}
