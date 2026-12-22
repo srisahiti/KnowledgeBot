@@ -1,0 +1,51 @@
+id,question,expected_answer,expected_articles,type
+1,Which article guarantees equality before law?,Article 14 guarantees equality before law and equal protection of laws.,14,easy
+2,Which article abolishes untouchability?,Article 17 abolishes untouchability and forbids its practice in any form.,17,easy
+3,Which article protects freedom of speech and expression?,"Article 19(1)(a) protects citizens' freedom of speech and expression, subject to constitutional restrictions.",19,easy
+4,Which article protects life and personal liberty?,Article 21 protects life and personal liberty except according to procedure established by law.,21,easy
+5,What age group is entitled to free and compulsory education?,Children aged six to fourteen years.,21A,easy
+6,What is the minimum age for employment in a factory under Article 24?,"Children below fourteen years cannot be employed in factories, mines or other hazardous employment.",24,easy
+7,Which article provides the right to constitutional remedies?,Article 32 guarantees the right to move the Supreme Court for enforcement of fundamental rights.,32,easy
+8,Which article directs the State to organise village panchayats?,Article 40.,40,easy
+9,Which article deals with the Uniform Civil Code?,Article 44 directs the State to endeavour to secure a uniform civil code throughout India.,44,easy
+10,Which article lists fundamental duties?,Article 51A.,51A,easy
+11,Which article provides for the President of India?,Article 52.,52,easy
+12,What is the normal term of office of the President?,Five years from the date of entering office.,56,easy
+13,What is the minimum age to become President of India?,35 years.,58,easy
+14,Which article provides for the Vice-President of India?,Article 63.,63,easy
+15,Who appoints the Prime Minister?,The President.,75,easy
+16,What are the components of Parliament?,The President and two Houses: the Council of States and the House of the People.,79,easy
+17,What is the normal duration of the Lok Sabha?,"Five years from its first meeting unless sooner dissolved, subject to emergency provisions.",83,easy
+18,Which article provides for the annual financial statement?,Article 112.,112,easy
+19,At what age does a Supreme Court judge retire?,65 years.,124,easy
+20,Who appoints the Governor of a State?,The President by warrant under his hand and seal.,155,easy
+21,Who appoints the Chief Minister of a State?,The Governor.,164,easy
+22,What is the normal retirement age of a permanent High Court judge?,62 years.,217,easy
+23,Which article deals with the Election Commission?,Article 324.,324,easy
+24,Which article provides for a Financial Emergency?,Article 360.,360,easy
+25,Which article provides the procedure for amending the Constitution?,Article 368.,368,easy
+26,Can someone force me to work against my will?,"Article 23 prohibits forced labour, begar and trafficking, subject to its provision for compulsory public service.",23,vocab_gap
+27,How can the President be removed for breaking the Constitution?,Through impeachment for violation of the Constitution under Article 61.,61,vocab_gap
+28,Do citizens have an equal chance of getting government jobs?,"Article 16 guarantees equality of opportunity in public employment, subject to its provisions.",16,vocab_gap
+29,Am I free to follow and practise my religion?,"Article 25 protects freedom of conscience and religious profession, practice and propagation, subject to constitutional limitations.",25,vocab_gap
+30,Can the President forgive a person sentenced to death?,Yes. Article 72 empowers the President to grant pardons in cases involving a death sentence.,72,vocab_gap
+31,Who runs the Rajya Sabha as its official chairman?,The Vice-President is its ex officio Chairman.,64,vocab_gap
+32,Can Parliament go more than six months without meeting?,No. Six months must not intervene between the last sitting of one session and the first sitting of the next.,85,vocab_gap
+33,Must other courts follow the law declared by the Supreme Court?,Yes. Article 141 makes it binding on all courts within India.,141,vocab_gap
+34,Can a national emergency be declared because of an armed rebellion?,Yes. Armed rebellion is a ground for a proclamation of emergency under Article 352.,352,vocab_gap
+35,What happens if a State government cannot function according to the Constitution?,The President may issue a proclamation under Article 356 and assume specified governmental functions.,356,vocab_gap
+36,Which provisions allow the Supreme Court and High Courts to issue writs for fundamental rights?,Article 32 empowers the Supreme Court and Article 226 empowers High Courts.,32226,multi_article
+37,What is the minimum age for both the President and Vice-President?,Both must be at least 35 years old.,"58,66",multi_article
+38,Compare the retirement ages of Supreme Court and permanent High Court judges.,Supreme Court judges retire at 65 and permanent High Court judges at 62.,124217,multi_article
+39,Who appoints the Prime Minister and Chief Ministers respectively?,The President appoints the Prime Minister and the Governor appoints the Chief Minister.,75164,multi_article
+40,Compare the normal terms of the President and a Governor.,"Both have five-year terms, but a Governor holds office during the pleasure of the President.",56156,multi_article
+41,"Which articles deal with national emergency, failure of constitutional machinery in States and financial emergency?","Articles 352, 356 and 360 respectively.",352356360,multi_article
+42,Which articles give clemency powers to the President and Governors?,Article 72 gives powers to the President and Article 161 gives powers to Governors.,72161,multi_article
+43,What are the normal terms of the Lok Sabha and State Legislative Assemblies?,"Both normally last five years from their first meeting unless sooner dissolved, subject to emergency provisions.",83172,multi_article
+44,Who is the current Prime Minister of India?,The answer is not available in the provided Constitution document.,,unanswerable
+45,What is the punishment for theft?,The answer is not available in the provided Constitution document.,,unanswerable
+46,What is the speed limit on Indian highways?,The answer is not available in the provided Constitution document.,,unanswerable
+47,What is today's petrol price in India?,The answer is not available in the provided Constitution document.,,unanswerable
+48,What is the current population of India?,The answer is not available in the provided Constitution document.,,unanswerable
+49,What is the current repo rate of the Reserve Bank of India?,The answer is not available in the provided Constitution document.,,unanswerable
+50,Who won the latest Indian Premier League tournament?,The answer is not available in the provided Constitution document.,,unanswerable

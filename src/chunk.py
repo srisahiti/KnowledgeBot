@@ -38,7 +38,7 @@ def page_at(pos):
 
 # No ^ anchor here: we test each line start ourselves with .match(full, pos)
 ARTICLE_RE = re.compile(
-    r"(?:\d{1,2}\s*(?=\[))?\[?(\d{1,3}[A-Z]{0,2})\.\s+([A-Z].{0,250}?)\.—",
+    r"(?:\d{1,2}\s*(?=\[))?\[?(\d{1,3}[A-Z]{0,2})\.\s+(?:\d{1,2}\s*\[)?\s*([A-Z].{0,250}?)\]?\.—",
     re.S,
 )
 FOOTNOTE_WORDS = re.compile(r"w\.e\.f|\bAct\b|Subs\.|Ins\.|ibid|Amendment\)")
