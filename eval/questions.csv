@@ -29,19 +29,19 @@ id,question,expected_answer,expected_articles,type
 28,Do citizens have an equal chance of getting government jobs?,"Article 16 guarantees equality of opportunity in public employment, subject to its provisions.",16,vocab_gap
 29,Am I free to follow and practise my religion?,"Article 25 protects freedom of conscience and religious profession, practice and propagation, subject to constitutional limitations.",25,vocab_gap
 30,Can the President forgive a person sentenced to death?,Yes. Article 72 empowers the President to grant pardons in cases involving a death sentence.,72,vocab_gap
-31,Who runs the Rajya Sabha as its official chairman?,The Vice-President is its ex officio Chairman.,64,vocab_gap
+31,Who runs the Rajya Sabha as its official chairman?,The Vice-President is its ex officio Chairman.,64;89,vocab_gap
 32,Can Parliament go more than six months without meeting?,No. Six months must not intervene between the last sitting of one session and the first sitting of the next.,85,vocab_gap
 33,Must other courts follow the law declared by the Supreme Court?,Yes. Article 141 makes it binding on all courts within India.,141,vocab_gap
 34,Can a national emergency be declared because of an armed rebellion?,Yes. Armed rebellion is a ground for a proclamation of emergency under Article 352.,352,vocab_gap
 35,What happens if a State government cannot function according to the Constitution?,The President may issue a proclamation under Article 356 and assume specified governmental functions.,356,vocab_gap
-36,Which provisions allow the Supreme Court and High Courts to issue writs for fundamental rights?,Article 32 empowers the Supreme Court and Article 226 empowers High Courts.,32226,multi_article
-37,What is the minimum age for both the President and Vice-President?,Both must be at least 35 years old.,"58,66",multi_article
-38,Compare the retirement ages of Supreme Court and permanent High Court judges.,Supreme Court judges retire at 65 and permanent High Court judges at 62.,124217,multi_article
-39,Who appoints the Prime Minister and Chief Ministers respectively?,The President appoints the Prime Minister and the Governor appoints the Chief Minister.,75164,multi_article
-40,Compare the normal terms of the President and a Governor.,"Both have five-year terms, but a Governor holds office during the pleasure of the President.",56156,multi_article
-41,"Which articles deal with national emergency, failure of constitutional machinery in States and financial emergency?","Articles 352, 356 and 360 respectively.",352356360,multi_article
-42,Which articles give clemency powers to the President and Governors?,Article 72 gives powers to the President and Article 161 gives powers to Governors.,72161,multi_article
-43,What are the normal terms of the Lok Sabha and State Legislative Assemblies?,"Both normally last five years from their first meeting unless sooner dissolved, subject to emergency provisions.",83172,multi_article
+36,Which provisions allow the Supreme Court and High Courts to issue writs for fundamental rights?,Article 32 empowers the Supreme Court and Article 226 empowers High Courts.,32;226,multi_article
+37,What is the minimum age for both the President and Vice-President?,Both must be at least 35 years old.,58;66,multi_article
+38,Compare the retirement ages of Supreme Court and permanent High Court judges.,Supreme Court judges retire at 65 and permanent High Court judges at 62.,124;217,multi_article
+39,Who appoints the Prime Minister and Chief Ministers respectively?,The President appoints the Prime Minister and the Governor appoints the Chief Minister.,75;164,multi_article
+40,Compare the normal terms of the President and a Governor.,"Both have five-year terms, but a Governor holds office during the pleasure of the President.",56;156,multi_article
+41,"Which articles deal with national emergency, failure of constitutional machinery in States and financial emergency?","Articles 352, 356 and 360 respectively.",352;356;360,multi_article
+42,Which articles give clemency powers to the President and Governors?,Article 72 gives powers to the President and Article 161 gives powers to Governors.,72;161,multi_article
+43,What are the normal terms of the Lok Sabha and State Legislative Assemblies?,"Both normally last five years from their first meeting unless sooner dissolved, subject to emergency provisions.",83;172,multi_article
 44,Who is the current Prime Minister of India?,The answer is not available in the provided Constitution document.,,unanswerable
 45,What is the punishment for theft?,The answer is not available in the provided Constitution document.,,unanswerable
 46,What is the speed limit on Indian highways?,The answer is not available in the provided Constitution document.,,unanswerable
